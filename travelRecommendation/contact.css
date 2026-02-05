@@ -1,0 +1,117 @@
+/* Fő nav sáv */
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: linear-gradient(to right, #020855, #078af5);
+  padding: 20px 20px;
+    box-shadow: 0 2px 5px #000005d2;
+  color: black;
+}
+
+/* Bal oldal: logó + név */
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo {
+  width: 30px;
+  height: 30px;
+}
+
+.site-title {
+  font-size: 1.5em;
+}
+
+/* Középső menüpontok */
+.nav-center {
+  display: flex;
+  list-style: none;
+  gap: 40px;
+  padding: 0;
+  margin: 0;
+}
+
+.nav-center li a {
+  color: white;
+  text-decoration: none;
+}
+
+.nav-center li a:hover {
+  text-shadow: #070707 0px 0px 10px;
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+    height:100vh;
+    background-image:url(island.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: rgb(8, 207, 207);
+}
+
+    .tartalom {
+      margin-top: 20px;
+      padding: 20px;
+      background-color: rgba(255, 255, 255, 0.8);
+    }
+
+
+
+  .social-row {
+    position: fixed;
+    display: flex;
+    flex-direction: column;
+    justify-content: left;
+    gap: 15px;
+    margin-top: 20px;
+  }
+
+    .social-row a {
+      color: rgb(252, 252, 252);
+      text-decoration: none;
+      font-size: 24px;
+      transition: color 0.3s ease;
+    }
+
+    .social-row a:hover {
+      color: #c7dd04;
+    }
+
+.contact-form {
+  max-width: 500px;
+  margin: 0 auto;
+  background: none;
+  padding: 25px;
+  border-radius: 10px;
+}
+.contact-form label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+  color: #444;
+}
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 1em;
+  box-sizing: border-box;
+}
+.contact-form button {
+background: transparent;
+  border: none;
+  cursor: pointer;
+  color: white;
+  font-size: 1.2em;
+  padding-right: 8px;
+  transition: transform 0.2s ease;
+}
+  

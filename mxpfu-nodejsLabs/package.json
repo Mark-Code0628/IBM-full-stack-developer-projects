@@ -1,0 +1,30 @@
+{
+  "name": "crud",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon index.js",
+    "start_auth": "nodemon index_withauth.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2",
+    "express-session": "^1.18.2",
+    "jsonwebtoken": "^9.0.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ibm-developer-skills-network/mxpfu-nodejsLabs.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ibm-developer-skills-network/mxpfu-nodejsLabs/issues"
+  },
+  "homepage": "https://github.com/ibm-developer-skills-network/mxpfu-nodejsLabs#readme",
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}

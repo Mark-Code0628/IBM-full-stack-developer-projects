@@ -1,0 +1,29 @@
+theia@theia-szakalmark06:/home/project/xrwvm-fullstack_developer_capstone$
+ gh run view 21095083179 --verbose
+
+✓ main Lint Code · 21095083179
+Triggered via push about 59 minutes ago
+
+JOBS
+✓ Lint Python Files in 8s (ID 60671456908)
+  ✓ Set up job
+  ✓ Checkout Repository
+  ✓ Set up Python
+  ✓ Install dependencies
+  ✓ Print working directory
+  ✓ Run Linter
+  ✓ Post Set up Python
+  ✓ Post Checkout Repository
+  ✓ Complete job
+✓ Lint JavaScript Files in 12s (ID 60671456914)
+  ✓ Set up job
+  ✓ Checkout Repository
+  ✓ Install Node.js
+  ✓ Install JSHint
+  ✓ Run Linter
+  ✓ Post Install Node.js
+  ✓ Post Checkout Repository
+  ✓ Complete job
+
+For more information about a job, try: gh run view --job=<job-id>
+View this run on GitHub: https://github.com/Mark-Cyber0628/xrwvm-fullstack_developer_capstone/actions/runs/21095083179
