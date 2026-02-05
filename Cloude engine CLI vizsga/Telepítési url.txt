@@ -1,5 +1,0 @@
-1.
-PRODLIST_URL=https://prodlist.24yhuqppzowz.us-south.codeengine.appdomain.cloud
-
-2.
-DEALERDETAILS_URL=https://dealerdetails.24yhuqppzowz.us-south.codeengine.appdomain.cloud

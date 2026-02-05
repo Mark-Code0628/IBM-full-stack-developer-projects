@@ -1,2 +1,0 @@
-theia@theiadocker-szakalmark06:~$ curl -X GET "https://sentianalyzer.2549wssrg8sp.us-south.codeengine.appdomain.cloud/analyze/Fantastic%20services"
-{"sentiment": "positive"}theia@theiadocker-szakalmark06:~$ 
