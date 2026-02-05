@@ -1,0 +1,14 @@
+1. 
+https://github.com/Mark-Cyber0628/Django-project/blob/main/onlinecourse/models.py
+
+2.
+https://github.com/Mark-Cyber0628/Django-project/blob/main/onlinecourse/admin.py
+
+3.
+https://github.com/Mark-Cyber0628/Django-project/blob/main/onlinecourse/templates/onlinecourse/course_detail_bootstrap.html
+
+4.urls
+https://github.com/Mark-Cyber0628/Django-project/blob/main/onlinecourse/urls.py
+
+5. views
+https://github.com/Mark-Cyber0628/Django-project/blob/main/onlinecourse/views.py
